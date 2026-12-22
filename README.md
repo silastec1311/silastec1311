@@ -1,8 +1,8 @@
 - 👋 Oi, eu sou o @silastec1311
-- 👀 estou interessado em hacking ético e programação no geral ...
-- 🌱 eu sempre estou aprendendo coisas novas, mas, no momento em que isso foi escrito, estou aprendendo C++ ...
-- 📫 Nenhuma forma de contato por enquanto
-- ⚡ nenhum fato engraçado por agora
+- 👀 Interessado em programação de baixo nível (embora tenha dado uma parada de uns tempos pra cá) e outras áreas.
+- 🌱 Eu já fui uma pessoa muito interessada em aprender coisas novas, mas agora me deu um desânimo desgraçado.
+- 📫 Nenhuma forma de contato!
+- ⚡ Feijão com Farinha
 
 <!---
 
